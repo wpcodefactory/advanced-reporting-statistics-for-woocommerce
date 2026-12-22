@@ -1760,7 +1760,12 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 						if ( is_array( $v ) ) {
 							$v = $v[0];
 						}
-						$line[] = is_float( $v ) || 'money' === $c[1] && is_numeric( $v ) ? wc_format_decimal( $v, wc_get_price_decimals() ) : $v;
+						if ( 'money' === $c[1] && is_numeric( $v ) ) {
+							$v = wc_format_decimal( $v, wc_get_price_decimals() );
+						} elseif ( is_float( $v ) ) {
+							$v = floor( $v ) === $v ? (int) $v : wc_format_decimal( $v, 2 );
+						}
+						$line[] = $v;
 					}
 					if ( $multi ) {
 						array_unshift( $line, $cur );
