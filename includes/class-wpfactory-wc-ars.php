@@ -74,9 +74,20 @@ if ( ! class_exists( 'WPFactory_WC_ARS' ) ) :
 				return;
 			}
 
+			// Shared core (the same code ships in Pro).
+			$core = plugin_dir_path( WPFACTORY_WC_ARS_FILE ) . 'includes/core/';
+			require_once $core . 'class-wpfactory-wc-ars-core.php';
+			require_once $core . 'class-wpfactory-wc-ars-data.php';
+			require_once $core . 'class-wpfactory-wc-ars-admin.php';
+			require_once $core . 'class-wpfactory-wc-ars-dashboard.php';
+			WPFactory_WC_ARS_Data::hooks();
+
 			// Admin.
 			if ( is_admin() ) {
 				$this->admin();
+				WPFactory_WC_ARS_Admin::init();
+				WPFactory_WC_ARS_Dashboard::init();
+				add_action( 'wpfactory_wc_ars_output_settings', array( 'WPFactory_WC_ARS_Admin', 'render' ) );
 			}
 		}
 
@@ -120,9 +131,8 @@ if ( ! class_exists( 'WPFactory_WC_ARS' ) ) :
 				__( 'Reports', 'webd-woocommerce-advanced-reporting-statistics' ) .
 			'</a>';
 
-			$pro_url        = 'https://extend-wp.com/product/woocommerce-advanced-reporting-statistics/';
-			$custom_links[] = '<a target="_blank" style="font-weight: bold; color: green;" href="' . $pro_url . '">' .
-				__( 'Go Pro', 'webd-woocommerce-advanced-reporting-statistics' ) .
+			$custom_links[] = '<a target="_blank" rel="noopener" href="' . esc_url( WPFactory_WC_ARS_Core::pro_url() ) . '">' .
+				__( 'Pro version', 'webd-woocommerce-advanced-reporting-statistics' ) .
 			'</a>';
 
 			return array_merge( $custom_links, $links );

@@ -1,0 +1,214 @@
+/**
+ * Advanced Reporting and Statistics for WooCommerce - admin design.
+ *
+ * WPF house set: paper #F7F4EA, white cards with 22px radius, ink #171509, tool blue #6BBFFF, pill buttons.
+ * Every rule is scoped under .wpf-ars, loaded on the plugin page only.
+ *
+ * @package WPFactory\WC_ARS
+ */
+
+.wpf-ars {
+	--bg: #f7f4ea;
+	--surface: #fff;
+	--surface-2: #fbf9f2;
+	--line: #e6e0cf;
+	--line-strong: #cfc8b4;
+	--ink: #171509;
+	--muted: #5e5a4c;
+	--accent: #6bbfff;
+	--accent-hover: #56b2f7;
+	--accent-ink: #0b4f86;
+	--accent-soft: #eaf5ff;
+	--accent-line: #b9dcf7;
+	--ok: #1f7a43;
+	--ok-soft: #e7f5ec;
+	--warn: #8a5200;
+	--warn-soft: #fff4e0;
+	--warn-line: #e8c98a;
+	--bad: #b42318;
+	--bad-soft: #fdecea;
+	--neutral-soft: #efebdf;
+	--placeholder: #6f6a59;
+	--on-ink: #fff;
+	--r-card: 22px;
+	--r-ctl: 10px;
+	--r-pill: 999px;
+	--font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	--bar-top: var(--wp-admin--admin-bar--height, 32px);
+	color-scheme: light;
+	background: var(--bg);
+	color: var(--ink);
+	font: 14px/1.45 var(--font);
+}
+
+.wpf-ars.wrap {
+	margin: 0 0 0 -20px;
+	padding: 0;
+	min-height: calc(100vh - var(--bar-top));
+}
+
+@media screen and (max-width: 782px) {
+	.wpf-ars { --bar-top: 46px; }
+	.wpf-ars.wrap { margin-left: -10px; }
+}
+
+.wpf-ars *, .wpf-ars *::before, .wpf-ars *::after { box-sizing: border-box; }
+.wpf-ars [hidden] { display: none !important; }
+.wpf-ars a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+.wpf-ars a:hover { text-decoration: underline; }
+.wpf-ars a:focus-visible, .wpf-ars button:focus-visible, .wpf-ars input:focus-visible, .wpf-ars select:focus-visible, .wpf-ars [tabindex]:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; box-shadow: none; }
+.wpf-ars p { margin: 0; }
+.wpf-ars .muted { color: var(--muted); }
+.wpf-ars .wpf-ars-wp-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0; padding: 0; }
+
+/* Top bar */
+.wpf-ars .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--surface); border-bottom: 1px solid var(--line); padding: 10px 16px; position: sticky; top: var(--bar-top); z-index: 20; flex-wrap: wrap; }
+.wpf-ars .left { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; min-width: 0; }
+.wpf-ars .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; }
+.wpf-ars .brand-mark { width: 32px; height: 32px; display: block; flex-shrink: 0; }
+.wpf-ars .edition { font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line-strong); border-radius: 6px; padding: 1px 6px; }
+.wpf-ars .nav { display: flex; gap: 2px; flex-wrap: wrap; }
+.wpf-ars .nav a { color: var(--ink); font-weight: 500; padding: 8px 12px; border-radius: var(--r-pill); }
+.wpf-ars .nav a:hover { background: var(--neutral-soft); text-decoration: none; }
+.wpf-ars .nav a.on { background: var(--ink); color: var(--on-ink); }
+.wpf-ars .pill-credits { font-size: 12px; font-weight: 700; background: var(--accent-soft); color: var(--accent-ink); border: 1px solid var(--accent-line); border-radius: var(--r-pill); padding: 4px 10px; }
+
+/* Page */
+.wpf-ars .page { max-width: 1320px; margin: 0 auto; padding: 24px 16px 64px; }
+.wpf-ars .page-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
+.wpf-ars .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.wpf-ars h1 { font-size: 30px; line-height: 1.15; margin: 6px 0 0; font-weight: 700; color: var(--ink); padding: 0; }
+.wpf-ars .lead { color: var(--muted); margin-top: 6px; max-width: 680px; }
+.wpf-ars .head-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.wpf-ars .range-line { margin: 0 0 12px; }
+.wpf-ars .cur-title { font-size: 18px; margin: 24px 0 12px; }
+.wpf-ars .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+/* Cards */
+.wpf-ars .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; min-width: 0; max-width: none; padding: 0; margin: 0; box-shadow: none; }
+.wpf-ars .card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.wpf-ars .card-title { font-size: 16px; font-weight: 700; margin: 0; padding: 0; }
+.wpf-ars .card-body { padding: 20px; }
+.wpf-ars .card-body.rows { padding: 4px 20px; }
+.wpf-ars .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 20px; border-top: 1px solid var(--line); background: var(--surface-2); flex-wrap: wrap; }
+.wpf-ars .filters-card { margin-bottom: 16px; }
+
+/* Buttons and controls */
+.wpf-ars .btn { font: 600 14px/1 var(--font); height: 40px; padding: 0 16px; border-radius: var(--r-pill); border: 1px solid transparent; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; text-decoration: none; }
+.wpf-ars .btn:hover { text-decoration: none; }
+.wpf-ars .btn-primary { background: var(--accent); color: var(--accent-ink); }
+.wpf-ars .btn-primary:hover { background: var(--accent-hover); color: var(--accent-ink); }
+.wpf-ars .btn-secondary { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+.wpf-ars .btn-secondary:hover { background: var(--neutral-soft); color: var(--ink); }
+.wpf-ars .btn-sm { height: 32px; padding: 0 12px; font-size: 13px; }
+.wpf-ars .btn[disabled] { opacity: .6; cursor: default; }
+.wpf-ars .ctl { height: 40px; min-height: 40px; border: 1px solid var(--line-strong); border-radius: var(--r-ctl); padding: 0 12px; font: 14px var(--font); background: var(--surface); color: var(--ink); max-width: 100%; box-shadow: none; line-height: 38px; }
+.wpf-ars select.ctl { appearance: none; -webkit-appearance: none; padding-right: 34px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%235E5A4C' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center; }
+.wpf-ars .ctl:disabled { background-color: var(--neutral-soft); color: var(--placeholder); border-color: var(--line); }
+.wpf-ars .filters { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.wpf-ars .field { display: flex; flex-direction: column; gap: 4px; min-width: 0; border: 0; margin: 0; padding: 0; max-width: 100%; }
+.wpf-ars .field-label { font-size: 12px; font-weight: 700; color: var(--muted); padding: 0; }
+.wpf-ars .custom-dates { display: flex; gap: 12px; flex-wrap: wrap; }
+.wpf-ars .pro-field { max-width: 320px; }
+.wpf-ars .pro-note { font-size: 12px; color: var(--muted); }
+.wpf-ars .search .ctl { width: 280px; max-width: 100%; }
+
+/* Segmented control (radios or buttons) */
+.wpf-ars .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: var(--r-pill); overflow: hidden; background: var(--surface); max-width: 100%; }
+.wpf-ars .seg button, .wpf-ars .seg-opt span { border: 0; background: none; padding: 0 14px; height: 38px; display: inline-flex; align-items: center; font: 600 13px var(--font); color: var(--ink); cursor: pointer; }
+.wpf-ars .seg button.on { background: var(--ink); color: var(--on-ink); }
+.wpf-ars .seg-opt { position: relative; margin: 0; }
+.wpf-ars .seg-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.wpf-ars .seg-opt input:checked + span { background: var(--ink); color: var(--on-ink); }
+.wpf-ars .seg-opt input:focus-visible + span { outline: 2px solid var(--accent-ink); outline-offset: -2px; }
+.wpf-ars .seg-opt.is-disabled span { color: var(--placeholder); cursor: default; }
+
+/* Chips */
+.wpf-ars .chip { display: inline-flex; align-items: center; font-size: 12px; font-weight: 700; border-radius: var(--r-pill); padding: 2px 9px; }
+.wpf-ars .chip-ok { background: var(--ok-soft); color: var(--ok); }
+.wpf-ars .chip-bad { background: var(--bad-soft); color: var(--bad); }
+.wpf-ars .chip-warn { background: var(--warn-soft); color: var(--warn); }
+.wpf-ars .chip-n { background: var(--neutral-soft); color: var(--muted); }
+
+/* Tiles */
+.wpf-ars .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.wpf-ars .tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); padding: 16px 18px; min-width: 0; }
+.wpf-ars .tile .label { font-size: 13px; color: var(--muted); font-weight: 600; display: flex; gap: 6px; align-items: center; }
+.wpf-ars .tile .value { font-size: 26px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.wpf-ars .tile .delta { font-size: 12px; font-weight: 700; margin-top: 2px; }
+.wpf-ars .up { color: var(--ok); }
+.wpf-ars .down { color: var(--bad); }
+.wpf-ars .flat { color: var(--muted); }
+.wpf-ars .info { display: inline-flex; width: 16px; height: 16px; border-radius: 50%; border: 1px solid var(--line-strong); font-size: 11px; align-items: center; justify-content: center; color: var(--muted); cursor: help; }
+
+/* Layout */
+.wpf-ars .grid-2 { display: grid; align-items: start; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; margin-top: 16px; }
+.wpf-ars .stack { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.wpf-ars .chart { height: 260px; position: relative; }
+.wpf-ars .row { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); align-items: center; }
+.wpf-ars .row:last-child { border-bottom: 0; }
+.wpf-ars .row .t { font-weight: 600; }
+.wpf-ars .row .h { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.wpf-ars .bar { height: 6px; background: var(--neutral-soft); border-radius: 4px; overflow: hidden; width: 120px; flex-shrink: 1; min-width: 40px; }
+.wpf-ars .bar i { display: block; height: 100%; background: var(--accent); }
+.wpf-ars .report { transition: opacity .15s; }
+.wpf-ars .report.is-loading { opacity: .5; }
+
+/* AI card */
+.wpf-ars .ai { border: 1px solid var(--accent-line); background: linear-gradient(180deg, var(--accent-soft), var(--surface) 70%); margin-bottom: 16px; }
+.wpf-ars .ai ul { margin: 10px 0 0; padding-left: 18px; list-style: disc; }
+.wpf-ars .ai li { margin: 4px 0; }
+.wpf-ars .ai-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.wpf-ars .spark { display: inline-block; width: 16px; height: 16px; }
+
+/* Tables */
+.wpf-ars .tables-card { margin-top: 16px; }
+.wpf-ars .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); padding: 0 12px; overflow-x: auto; }
+.wpf-ars .tabs a { padding: 12px 10px; color: var(--muted); font-weight: 600; border-bottom: 2px solid transparent; white-space: nowrap; }
+.wpf-ars .tabs a.on { color: var(--ink); border-bottom-color: var(--ink); }
+.wpf-ars .tabs a:hover { text-decoration: none; color: var(--ink); }
+.wpf-ars .tbl-wrap { overflow-x: auto; }
+.wpf-ars table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.wpf-ars th, .wpf-ars td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.wpf-ars th { font-size: 12px; color: var(--muted); font-weight: 700; background: var(--surface-2); }
+.wpf-ars td.num, .wpf-ars th.num { text-align: right; }
+.wpf-ars tr.total td { font-weight: 700; background: var(--surface-2); }
+.wpf-ars td.sub { padding-left: 30px; color: var(--muted); }
+
+/* Settings */
+.wpf-ars .settings { padding: 4px 20px; }
+.wpf-ars .checks { display: flex; flex-wrap: wrap; gap: 8px 16px; max-width: 520px; border: 0; margin: 0; padding: 0; }
+.wpf-ars .checks label { display: inline-flex; gap: 6px; align-items: center; }
+.wpf-ars .switch { position: relative; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 13px; }
+.wpf-ars .switch input { appearance: none; -webkit-appearance: none; width: 40px; height: 24px; border-radius: 12px; background: var(--line-strong); position: relative; cursor: pointer; margin: 0; border: 0; box-shadow: none; }
+.wpf-ars .switch input::before { display: none; }
+.wpf-ars .switch input::after { content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #fff; top: 3px; left: 3px; transition: left .15s; }
+.wpf-ars .switch input:checked { background: var(--ink); }
+.wpf-ars .switch input:checked::after { left: 19px; }
+.wpf-ars .save-state { margin-top: 10px; font-weight: 600; min-height: 20px; }
+.wpf-ars .save-state.ok { color: var(--ok); }
+.wpf-ars .save-state.bad { color: var(--bad); }
+
+/* Empty */
+.wpf-ars .empty { text-align: center; padding: 40px 20px; color: var(--muted); }
+.wpf-ars .empty .t { color: var(--ink); font-weight: 700; font-size: 16px; margin-bottom: 6px; }
+
+/* Side box (free) */
+.wpf-ars .side-box { margin-top: 16px; }
+.wpf-ars .side-box ul { margin: 8px 0 0; padding-left: 18px; list-style: disc; }
+
+@media (max-width: 900px) {
+	.wpf-ars .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.wpf-ars .grid-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+	.wpf-ars h1 { font-size: 24px; }
+	.wpf-ars .tile { padding: 12px 14px; }
+	.wpf-ars .tile .value { font-size: 20px; }
+	.wpf-ars .nav a { padding: 6px 9px; }
+	.wpf-ars .field, .wpf-ars .field .ctl, .wpf-ars .pro-field { width: 100%; }
+	.wpf-ars .seg { flex-wrap: wrap; border-radius: var(--r-ctl); }
+	.wpf-ars .page { padding: 16px 10px 48px; }
+	.wpf-ars .row { flex-wrap: wrap; }
+}
