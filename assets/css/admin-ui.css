@@ -219,3 +219,14 @@
 	.wpf-ars .page { padding: 16px 10px 48px; }
 	.wpf-ars .row { flex-wrap: wrap; }
 }
+
+/* AI summary */
+.wpf-ars .btn .spark { width: 14px; height: 14px; margin-right: 6px; vertical-align: -2px; }
+.wpf-ars [data-ai-slot]:empty { display: none; }
+.wpf-ars [data-ai-slot] { margin-bottom: 16px; }
+.wpf-ars .card.ai { border-left: 4px solid var(--accent); }
+.wpf-ars .card.ai ul { margin: 8px 0 0 18px; list-style: disc; }
+.wpf-ars .card.ai li { margin: 4px 0; }
+.wpf-ars .ai-note { color: var(--muted); font-size: 12px; margin-top: 12px; }
+.wpf-ars .pill-credits { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 13px; font-weight: 600; }
+.wpf-ars .pill-credits:hover { background: var(--neutral-soft); color: var(--ink); }

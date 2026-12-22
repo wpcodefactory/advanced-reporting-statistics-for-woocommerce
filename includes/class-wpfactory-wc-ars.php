@@ -80,6 +80,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS' ) ) :
 			require_once $core . 'class-wpfactory-wc-ars-data.php';
 			require_once $core . 'class-wpfactory-wc-ars-admin.php';
 			require_once $core . 'class-wpfactory-wc-ars-dashboard.php';
+			require_once $core . 'class-wpfactory-wc-ars-ai.php';
 			WPFactory_WC_ARS_Data::hooks();
 
 			// Admin.
@@ -87,6 +88,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS' ) ) :
 				$this->admin();
 				WPFactory_WC_ARS_Admin::init();
 				WPFactory_WC_ARS_Dashboard::init();
+				WPFactory_WC_ARS_AI::init();
 				add_action( 'wpfactory_wc_ars_output_settings', array( 'WPFactory_WC_ARS_Admin', 'render' ) );
 			}
 		}

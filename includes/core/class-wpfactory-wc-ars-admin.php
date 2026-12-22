@@ -106,6 +106,8 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 						'orders'  => __( 'Orders', 'webd-woocommerce-advanced-reporting-statistics' ),
 						'net'     => __( 'Net sales', 'webd-woocommerce-advanced-reporting-statistics' ),
 						'trend'   => __( 'Trend', 'webd-woocommerce-advanced-reporting-statistics' ),
+						'writing' => __( 'Writing the summary...', 'webd-woocommerce-advanced-reporting-statistics' ),
+						'connect' => __( 'Open the AI Credits screen', 'webd-woocommerce-advanced-reporting-statistics' ),
 					),
 				)
 			);
@@ -202,7 +204,8 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 			$saved  = get_user_meta( get_current_user_id(), self::VIEW_META, true );
 			$saved  = is_array( $saved ) ? $saved : array();
 			$pick   = function ( $key, $default ) use ( $src, $saved ) {
-				if ( isset( $src[ $key ] ) && '' !== $src[ $key ] ) {
+				if ( isset( $src[ $key ] ) && ( '' !== $src[ $key ] || isset( $src['range'] ) ) ) {
+					// A value sent with the filters form, even empty (a cleared filter), wins over the saved view.
 					return sanitize_text_field( wp_unslash( $src[ $key ] ) );
 				}
 				return isset( $saved[ $key ] ) ? $saved[ $key ] : $default;
@@ -672,7 +675,14 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 					WPFactory_WC_ARS_Core::page_url( array( 'screen' => 'products' ) ),
 					__( 'All products', 'webd-woocommerce-advanced-reporting-statistics' )
 				);
-				$countries = array_slice( $data['countries'], 0, 5 );
+				$countries = $data['countries'];
+				usort(
+					$countries,
+					function ( $a, $b ) {
+						return $b['orders'] <=> $a['orders'];
+					}
+				);
+				$countries = array_slice( $countries, 0, 5 );
 				$max       = $countries ? max( wp_list_pluck( $countries, 'orders' ) ) : 1;
 				echo '<div class="card"><div class="card-head"><h2 class="card-title">' . esc_html__( 'Where orders came from', 'webd-woocommerce-advanced-reporting-statistics' ) . '</h2></div><div class="card-body rows">';
 				foreach ( $countries as $c ) {

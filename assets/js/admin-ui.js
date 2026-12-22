@@ -347,7 +347,61 @@
 		} );
 	}
 
+	function bindAi() {
+		var btn = app.querySelector( '[data-ai-summary]' );
+		if ( ! btn ) {
+			return;
+		}
+		btn.addEventListener( 'click', function () {
+			var form = app.querySelector( '[data-filters]' );
+			var slot = app.querySelector( '[data-ai-slot]' );
+			if ( ! form || ! slot ) {
+				return;
+			}
+			var fd = new FormData( form );
+			fd.append( 'action', 'wpfactory_wc_ars_ai_summary' );
+			fd.append( 'nonce', btn.getAttribute( 'data-nonce' ) );
+			btn.disabled = true;
+			btn.setAttribute( 'aria-busy', 'true' );
+			slot.innerHTML = '<div class="card ai"><div class="card-body muted">' + ( ( cfg.i18n && cfg.i18n.writing ) || '...' ) + '</div></div>';
+			fetch( cfg.ajax, { method: 'POST', credentials: 'same-origin', body: fd } )
+				.then( function ( r ) {
+					return r.json();
+				} )
+				.then( function ( res ) {
+					if ( res && res.success ) {
+						slot.innerHTML = res.data.html;
+						return;
+					}
+					var msg = ( res && res.data && res.data.message ) || cfg.i18n.error;
+					var box = document.createElement( 'div' );
+					box.className = 'card ai';
+					var body = document.createElement( 'div' );
+					body.className = 'card-body';
+					body.textContent = msg.replace( /(https?:\/\/\S+)$/, '' );
+					var link = msg.match( /(https?:\/\/\S+)$/ );
+					if ( link ) {
+						var a = document.createElement( 'a' );
+						a.href = link[ 1 ];
+						a.textContent = link[ 1 ].indexOf( 'wpfactory-ai' ) !== -1 ? cfg.i18n.connect : link[ 1 ];
+						body.appendChild( a );
+					}
+					box.appendChild( body );
+					slot.innerHTML = '';
+					slot.appendChild( box );
+				} )
+				.catch( function () {
+					slot.innerHTML = '';
+				} )
+				.finally( function () {
+					btn.disabled = false;
+					btn.removeAttribute( 'aria-busy' );
+				} );
+		} );
+	}
+
 	bindFilters( app.querySelector( '[data-filters]' ) );
+	bindAi();
 	bindReport();
 	bindSettings();
 	document.dispatchEvent( new CustomEvent( 'wpfArsReady' ) );
