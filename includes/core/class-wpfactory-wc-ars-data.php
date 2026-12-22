@@ -185,16 +185,14 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 			if ( 'year' === $mode ) {
 				$cf = $from->modify( '-1 year' );
 				$ct = $to->modify( '-1 year' );
-			} elseif ( $from->format( 'd' ) === '01' && ( $to->format( 'Y-m' ) === $from->format( 'Y-m' ) ) ) {
-				// Month to date or a whole month: the same days of the month before (capped at its length).
-				$cf      = $from->modify( 'first day of last month' );
-				$last    = (int) $cf->format( 't' );
-				$day     = min( (int) $to->format( 'd' ), $last );
-				$ct      = $cf->setDate( (int) $cf->format( 'Y' ), (int) $cf->format( 'm' ), $day );
-				$is_full = $to->format( 'd' ) === $to->format( 't' );
-				if ( $is_full ) {
-					$ct = $cf->modify( 'last day of this month' );
-				}
+			} elseif ( '01' === $from->format( 'd' ) ) {
+				// Ranges that start on the 1st (month so far, whole months, last 12 months): the same days, whole months back.
+				$months = ( (int) $to->format( 'Y' ) * 12 + (int) $to->format( 'n' ) ) - ( (int) $from->format( 'Y' ) * 12 + (int) $from->format( 'n' ) ) + 1;
+				$cf     = $from->modify( '-' . $months . ' months' );
+				$tm     = $to->modify( 'first day of this month' )->modify( '-' . $months . ' months' );
+				$last   = (int) $tm->format( 't' );
+				$day    = $to->format( 'd' ) === $to->format( 't' ) ? $last : min( (int) $to->format( 'd' ), $last );
+				$ct     = $tm->setDate( (int) $tm->format( 'Y' ), (int) $tm->format( 'm' ), $day );
 			} else {
 				$len = self::days( $args['from'], $args['to'] );
 				$ct  = $from->modify( '-1 day' );
@@ -677,10 +675,13 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 					$cur[ $c ]['customers'],
 					$ckey,
 					array( 'orders' => 1, 'sales' => (float) $o['total'], 'net' => $net_order ),
-					array( 'customer_id' => (int) $o['customer_id'], 'email' => (string) $o['email'], 'name' => (string) $o['name'], 'country' => (string) $o['country'], 'last' => $o['day'] )
+					array( 'customer_id' => (int) $o['customer_id'], 'email' => (string) $o['email'], 'name' => (string) $o['name'], 'country' => (string) $o['country'], 'first' => $o['day'], 'last' => $o['day'] )
 				);
 				if ( $o['day'] > $cur[ $c ]['customers'][ $ckey ]['last'] ) {
 					$cur[ $c ]['customers'][ $ckey ]['last'] = $o['day'];
+				}
+				if ( $o['day'] < $cur[ $c ]['customers'][ $ckey ]['first'] ) {
+					$cur[ $c ]['customers'][ $ckey ]['first'] = $o['day'];
 				}
 			}
 

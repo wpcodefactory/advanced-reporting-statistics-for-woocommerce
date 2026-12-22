@@ -150,6 +150,8 @@
 	function load( form ) {
 		var area = app.querySelector( '[data-report]' );
 		if ( ! area ) {
+			// Screens without a live report area (added by extensions) reload with the new choices.
+			form.submit();
 			return;
 		}
 		if ( busy ) {
@@ -189,7 +191,10 @@
 				}
 				var v = res.data.view;
 				var url = new URL( window.location.href );
-				[ 'range', 'compare', 'group', 'tab' ].forEach( function ( k ) {
+				Object.keys( v ).forEach( function ( k ) {
+					if ( k === 'from' || k === 'to' ) {
+						return;
+					}
 					if ( v[ k ] ) {
 						url.searchParams.set( k, v[ k ] );
 					} else {
@@ -226,6 +231,15 @@
 			e.preventDefault();
 			load( form );
 		} );
+		var clear = form.querySelector( '[data-clear-filters]' );
+		if ( clear ) {
+			clear.addEventListener( 'click', function () {
+				form.querySelectorAll( '[name^="f_"]' ).forEach( function ( el ) {
+					el.value = '';
+				} );
+				load( form );
+			} );
+		}
 		form.addEventListener( 'change', function ( e ) {
 			var custom = form.querySelector( '[data-custom]' );
 			if ( e.target.name === 'range' ) {

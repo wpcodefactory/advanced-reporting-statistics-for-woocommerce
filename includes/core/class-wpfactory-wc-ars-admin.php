@@ -230,9 +230,9 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 			if ( $group && self::too_many_points( $from, $to, $group ) ) {
 				$group = '';
 			}
-			$tab = $pick( 'tab', 'period' );
-			$tab = array_key_exists( $tab, self::tabs() ) ? $tab : 'period';
-			return array(
+			$tab  = $pick( 'tab', 'period' );
+			$tab  = array_key_exists( $tab, self::tabs() ) ? $tab : 'period';
+			$view = array(
 				'range'   => $preset,
 				'from'    => $from,
 				'to'      => $to,
@@ -240,6 +240,13 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 				'group'   => $group,
 				'tab'     => $tab,
 			);
+			/**
+			 * Filters the view. Extensions add their own keys (filters) from the request or the saved view.
+			 *
+			 * @param array    $view  View.
+			 * @param callable $pick  function( $key, $default ): value from the request, else the saved view.
+			 */
+			return apply_filters( 'wpfactory_wc_ars_view', $view, $pick );
 		}
 
 		/**
@@ -305,12 +312,19 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 		 * @return array
 		 */
 		public static function report_args( $view ) {
-			return array(
+			$args = array(
 				'from'      => $view['from'],
 				'to'        => $view['to'],
 				'group'     => $view['group'],
 				'date_type' => self::date_type(),
 			);
+			/**
+			 * Filters the report arguments of a view (extensions pass their filter keys on).
+			 *
+			 * @param array $args Report arguments.
+			 * @param array $view View.
+			 */
+			return apply_filters( 'wpfactory_wc_ars_view_args', $args, $view );
 		}
 
 		/**
@@ -436,18 +450,15 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 		 * @param string $tab    Table.
 		 */
 		public static function export_button( $screen, $view, $tab ) {
-			$url = add_query_arg(
+			$query = array_merge(
+				$view,
 				array(
-					'action'  => 'wpfactory_wc_ars_export',
-					'range'   => $view['range'],
-					'from'    => $view['from'],
-					'to'      => $view['to'],
-					'group'   => $view['group'],
-					'tab'     => $tab,
+					'action'   => 'wpfactory_wc_ars_export',
+					'tab'      => $tab,
 					'_wpnonce' => wp_create_nonce( 'wpfactory_wc_ars_export' ),
-				),
-				admin_url( 'admin-post.php' )
+				)
 			);
+			$url   = add_query_arg( array_map( 'rawurlencode', array_filter( array_map( 'strval', $query ), 'strlen' ) ), admin_url( 'admin-post.php' ) );
 			echo '<a class="btn btn-secondary" data-export href="' . esc_url( $url ) . '">' . esc_html__( 'Export CSV', 'webd-woocommerce-advanced-reporting-statistics' ) . '</a>';
 		}
 
