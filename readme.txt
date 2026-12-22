@@ -1,7 +1,7 @@
 === Advanced Reporting and Statistics for WooCommerce ===
 Contributors: wpcodefactory
 Tags: woocommerce reports, sales report, woocommerce analytics, statistics, export
-Stable tag: 5.4.5
+Stable tag: 6.0.0
 Requires at least: 6.2
 Requires PHP: 7.4
 Tested up to: 7.2
@@ -72,7 +72,7 @@ For the AI summary, this plugin sends the report's totals for the chosen dates: 
 
 == Changelog ==
 
-= Next release =
+= 6.0.0 - 22/12/2026 =
 * New: a rebuilt reports page with tiles, a comparison with the period before or last year, a chart by day, week, month or year, and tables for every report.
 * New: numbers follow WooCommerce Analytics (refunds on their own day, store time zone, one currency at a time).
 * New: Products and Stock screens, CSV export of any table, dashboard widget.
@@ -83,7 +83,7 @@ For the AI summary, this plugin sends the report's totals for the chosen dates: 
 * Removed: the old orders text file and its scheduled task; reports read orders directly.
 * Requires WordPress 6.2 and WooCommerce 8.0 or newer.
 * Tested up to: 7.2.
-
+* Dev - WPFactory Cross-Selling - Library updated (to v1.2.4).
 
 = 5.4.5 - 23/11/2026 =
 * WC tested up to: 11.3.

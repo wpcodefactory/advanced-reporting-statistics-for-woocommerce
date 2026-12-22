@@ -3,7 +3,7 @@
  * Plugin Name: Advanced Reporting and Statistics for WooCommerce
  * Plugin URI: https://extend-wp.com/advanced-reporting-statistics-plugin-for-woocommerce/
  * Description: A comprehensive WordPress Plugin for WooCommerce Reports, Statistics, Analytics & Forecasting Tool for Orders, Sales, Products, Countries, Payment Gateways Shipping, Tax, Refunds, Top Products.
- * Version: 5.4.5
+ * Version: 6.0.0
  * Author: WPFactory
  * Author URI: https://wpfactory.com
  * Requires at least: 6.2
@@ -95,7 +95,7 @@ foreach ( $webd_wc_ars_pro_plugins as $webd_wc_ars_pro_plugin ) { // phpcs:ignor
 	return;
 }
 
-defined( 'WPFACTORY_WC_ARS_VERSION' ) || define( 'WPFACTORY_WC_ARS_VERSION', '5.4.5' );
+defined( 'WPFACTORY_WC_ARS_VERSION' ) || define( 'WPFACTORY_WC_ARS_VERSION', '6.0.0' );
 
 defined( 'WPFACTORY_WC_ARS_FILE' ) || define( 'WPFACTORY_WC_ARS_FILE', __FILE__ );
 
