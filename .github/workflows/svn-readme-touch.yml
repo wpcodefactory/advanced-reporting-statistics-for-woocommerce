@@ -1,0 +1,26 @@
+name: One-off - readme to wp.org SVN
+on:
+  workflow_dispatch:
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install SVN
+        run: sudo apt-get update && sudo apt-get install -y subversion
+      - name: Commit readme to trunk and tags/6.0.0
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: ${{ secrets.SVN_PLUGIN_SLUG }}
+        run: |
+          set -e
+          URL="https://plugins.svn.wordpress.org/${SLUG}"
+          for P in trunk tags/6.0.0; do
+            D="svn-$(echo $P | tr '/' '-')"
+            svn checkout --depth empty "$URL/$P" "$D"
+            svn update "$D/readme.txt"
+            cp readme.txt "$D/readme.txt"
+            svn diff "$D/readme.txt" | head -20
+            svn commit "$D" -m "Readme: changelog line for 6.0.0" --no-auth-cache --non-interactive --username "$SVN_USERNAME" --password "$SVN_PASSWORD"
+          done

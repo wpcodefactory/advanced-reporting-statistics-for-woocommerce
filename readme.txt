@@ -84,6 +84,7 @@ For the AI summary, this plugin sends the report's totals for the chosen dates: 
 * Requires WordPress 6.2 and WooCommerce 8.0 or newer.
 * Tested up to: 7.2.
 * Dev - WPFactory Cross-Selling - Library updated (to v1.2.4).
+* Tested with WooCommerce 11.3.
 
 = 5.4.5 - 23/11/2026 =
 * WC tested up to: 11.3.
