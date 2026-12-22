@@ -1,100 +1,89 @@
 === Advanced Reporting and Statistics for WooCommerce ===
 Contributors: wpcodefactory
-Tags: reporting, woocommerce statistics, sales report, analytics, woocommerce sales
+Tags: woocommerce reports, sales report, woocommerce analytics, statistics, export
 Stable tag: 5.4.5
-Requires at least: 4.6
+Requires at least: 6.2
 Requires PHP: 7.4
-Tested up to: 7.1
+Tested up to: 7.2
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Comprehensive WooCommerce reporting plugin: sales reports, statistics, analytics & forecasts for orders, products, customers, countries & more.
+Clear WooCommerce sales reports: sales, orders, products, categories, countries, coupons, tax and refunds, compared with the period before.
 
 == Description ==
 
-<p>A comprehensive WordPress Plugin for Advanced WooCommerce Reporting of Product Sales, Statistics, Analytics & Forecasting Tool for Orders, Sales, Products, Countries, Payment Gateways Shipping, Tax, Refunds, Top Products</p>
+See how your store is doing on one page. Pick dates, compare with the period before or last year, and read sales, net sales, orders, average order, items sold, refunds, tax and shipping at a glance. Every number has a short note that says what it counts.
 
-<p>Get Sales Report  - Reports of Product Sales for WooCommerce for either Completed Orders or Filter By Order Status </p>
+The numbers follow WooCommerce Analytics: refunds count on the day they were made, coupons and refunds come off net sales, dates are in your store's time zone, and each currency is reported on its own.
 
-== Fully compatible with WooCommerce HPOS Orders Tables ==
+= Reports =
 
-= Advanced WooCommerce Reporting Features =
+* Overview with tiles, a chart by day, week, month or year, top products and where orders came from
+* Compare with the period before or the same dates last year
+* Tables by period, orders, products (with variations), categories, countries, payment methods, coupons, tax, refunds and order status
+* Products: sold, net sales and change, with stock left
+* Stock: out of stock and running low
+* Export any table to CSV (opens in Excel and Google Sheets)
+* Dashboard widget: today and month so far
+* Choose which order statuses count, and whether orders count on the day they were placed or paid
+* Your dates, comparison and tab are remembered for you
+* Works with HPOS order tables and the older order storage
 
-* Visual Presentation with Bar & Charts
-* WooCommerce Statistics for your Sales and Orders
-* Search and Get Reports for Today, Yesterday, This Week, This Month, Last 2,3,6 Months
-* Get reports by Customer
-* Detailed Sales WooCommerce Reports
-* Orders Sales Report
-* Customers Sales Report
-* Countries Sales Report
-* WooCommerce Report By Payment Method
-* WooCommerce Product Sales Report
-* Product Category Sales Report
-* Coupons Report
-* Total Sales Analysis Grouped by Year, Month
-* Next Month's Sales Forecast for WooCommerce
-* TOP 5 WooCommerce Products Report
-* 100% Responsive
-* 100% with WooCommerce HPOS Orders Storage tables
+= AI summary (optional) =
 
-**[Get PRO Version with Search Product-Category ability, Low Stock Reminders, Email Report & Export Capabilities](https://extend-wp.com/product/woocommerce-advanced-reporting-statistics/ "Advanced WooCommerce Reporting - Statistics & Forecast PRO")**
+Click "Summarize this period" and get a few plain sentences on what changed and why, written from the report's totals. It runs on WPFactory AI credits: connect the site once with your email address; each account gets free credits every month on a live site. No customer details are sent. Nothing is sent until an administrator connects the site and you click the button.
 
-= PRO Features =
+= Pro =
 
-* Next Month's Forecast for Category or Product
-* Advanced Search Customly defined specific period | From - To dates
-* Search and Get Product Sales Reports by Month
-* Search and Get Product Sales Reports by Year
-* Get reports by City, Country, Payment Method
-* Search & Sort List Reports with input field
-* WooCommerce Sales Reports by Product
-* WooCommerce Sales Reports by Category
-* Next Month's Sales Forecast for Specified Product
-* Next Month's Sales Forecast for Specified Category
-* WooCommerce Stock Reports: Low Stock Reporting - you get a report for products low in stock, independent of sales
-* WooCommerce Stock Reports: LLatest Selling Products Low Stock Reminder - report for low stock of products that actually sell!
-* Email Report - get email on a Weekly or Monthly basis. The email includes This Month's, This Week's Report & Low Stock Management Report.
-* Export Reports in excel file - save reports in xlsx format for further analysis
-
-**[Get PRO Version with Search Product-Category ability, Low Stock Reminders, Email Report & Export Capabilities](https://extend-wp.com/product/woocommerce-advanced-reporting-statistics/ "Advanced WooCommerce Reporting - Statistics & Forecast PRO")**
-
-[youtube https://www.youtube.com/watch?v=ZsjD-FUEOJs&rel=0]
+[Reporting & Statistics Pro](https://wpfactory.com/item/woocommerce-advanced-reporting-and-statistics/) adds filters by product, category, country, payment method and customer; a Customers report with new and returning buyers; stock pace (days of stock left at the current rate); a scheduled sales report email; and a setting for which user role can see reports.
 
 == Installation ==
 
-1. Upload the plugin files to the `/wp-content/plugins` directory and unzip, or install the plugin through the WordPress plugins screen directly.
-2. Activate Advanced Reporting - WooCommerce Statistics & Forecast through the 'Plugins' screen in WordPress
-3. Use the Reporting & Statistics submenu  from WooCommerce to view the Sales Reports, Statistics and Forecast.
+1. Install and activate the plugin from Plugins > Add New.
+2. Open WPFactory > Reporting & Statistics.
+3. Pick a date range. That is all.
 
 == Frequently Asked Questions ==
 
-= Where to find forecasted Sales? =
-Navigate to 'PER MONTH' tab and at the bottom of the table you will find a Next Month's Forecast, along with average sales per month.
+= Why do my numbers differ from what I saw in version 5? =
+Version 6 follows WooCommerce Analytics: refunds are counted on the day they were made (not on the order's day), coupons and refunds come off net sales, and dates are in your store's time zone. Settings > "Orders that count as sales" lets you choose the statuses.
 
-= Orders are not loaded! what to do? =
-Check that wp-cron is active . You can install WP Cron control plugin . check the events . Check WP CRON events for fetchOrders_for_stats action and press run now . This will download yours orders to text file.
+= Where did the next month forecast go? =
+The chart shows a dotted trend line when it covers at least six full months. It is a straight-line fit of those months, not a promise.
+
+= Does the AI see my customers? =
+No. Only report totals (sales, orders, products, countries, coupons) are sent, and only when you click "Summarize this period".
 
 = Where do I report security bugs found in this plugin? =
 Please report security bugs found in the source code of the plugin through the [Patchstack Vulnerability Disclosure Program](https://patchstack.com/database/vdp/9e5fc701-d85e-4678-a0b4-5d5f26c56bf8). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
 
 == External services ==
 
-This plugin connects to services provided by ExtendWP (https://extend-wp.com), operated by WPFactory, for the following purposes:
+This plugin can use WPFactory AI (https://ai.wpfactory.com), a service by WPFactory, for its AI features, paid with WPFactory credits. Nothing is sent until a site administrator connects the site on the AI Credits screen with an email address and a 6-digit code sent to it. When connecting, the site address and that email address are sent. After that, the text of each AI request the plugin makes is sent when a user starts it; WPFactory AI passes it to Anthropic, its AI provider, to produce the answer. WPFactory AI keeps only numbers about each request (tokens, credits, time), never its content. Terms: https://wpfactory.com/terms-conditions/#wpfactory-ai Privacy: https://wpfactory.com/privacy-policy/#wpfactory-ai
 
-* Deactivation feedback: when you deactivate the plugin, the optional deactivation survey sends the reason you select and any comment you type to ExtendWP's feedback API (https://extend-wp.com/wp-json/feedback/v2/post). Nothing is sent unless you submit the survey.
-* Extensions popup: when an administrator views the plugin's admin pages, the plugin fetches a list of other ExtendWP plugins from ExtendWP's products API (https://extend-wp.com/wp-json/products/v2/product/category/excel) to show them in the "More plugins" popup. No personal data is sent with this request.
-
-ExtendWP's terms of service: https://wpfactory.com/terms-conditions/
-ExtendWP's privacy policy: https://wpfactory.com/privacy-policy/
+For the AI summary, this plugin sends the report's totals for the chosen dates: sales, orders and refunds by period, top products, countries, payment methods and coupon codes. It never sends customer names, email or postal addresses.
 
 == Screenshots ==
 
-1. Advanced WooCommerce Reporting - Statistics & Forecast | General Analysis - by date - here you find orders, customers, products, categories, coupons, countries, payment gateways report and tables.
-2. Advanced WooCommerce Reporting - Statistics & Forecast | Analysis Grouped by year
-3. Advanced WooCommerce Reporting - Statistics & Forecast | Analysis Grouped by Month and next Month's Forecast
+1. Overview: tiles, chart with the compared period, top products and countries.
+2. Report tables with CSV export.
+3. Products with stock left.
+4. Settings: orders that count and which date to use.
 
 == Changelog ==
+
+= Next release =
+* New: a rebuilt reports page with tiles, a comparison with the period before or last year, a chart by day, week, month or year, and tables for every report.
+* New: numbers follow WooCommerce Analytics (refunds on their own day, store time zone, one currency at a time).
+* New: Products and Stock screens, CSV export of any table, dashboard widget.
+* New: optional AI summary on WPFactory AI credits.
+* New: your dates and tabs are remembered.
+* Fix: every report request now checks a security token and the user's permission.
+* Removed: the deactivation survey and the "More plugins" popup (they contacted extend-wp.com).
+* Removed: the old orders text file and its scheduled task; reports read orders directly.
+* Requires WordPress 6.2 and WooCommerce 8.0 or newer.
+* Tested up to: 7.2.
+
 
 = 5.4.5 - 23/11/2026 =
 * WC tested up to: 11.3.

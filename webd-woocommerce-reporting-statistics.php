@@ -6,9 +6,9 @@
  * Version: 5.4.5
  * Author: WPFactory
  * Author URI: https://wpfactory.com
- * Requires at least: 4.6
+ * Requires at least: 6.2
  * Requires PHP: 7.4
- * WC requires at least: 2.2
+ * WC requires at least: 8.0
  * WC tested up to: 11.3
  * Requires Plugins: woocommerce
  * Text Domain: webd-woocommerce-advanced-reporting-statistics
