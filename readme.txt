@@ -1,7 +1,7 @@
 === Advanced Reporting and Statistics for WooCommerce ===
 Contributors: wpcodefactory
 Tags: woocommerce reports, sales report, woocommerce analytics, statistics, export
-Stable tag: 6.0.0
+Stable tag: 6.0.1
 Requires at least: 6.2
 Requires PHP: 7.4
 Tested up to: 7.2
@@ -71,6 +71,14 @@ For the AI summary, this plugin sends the report's totals for the chosen dates: 
 4. Settings: orders that count and which date to use.
 
 == Changelog ==
+
+= 6.0.1 - 27/12/2026 =
+* Fix - Order fees count in gross sales, net sales and sales, as in WooCommerce Analytics; a full refund of an order with a fee now adds up to zero.
+* Fix - The period before: Today, Yesterday, week and 7, 30 and 90 day ranges that start on the 1st now compare with the days just before.
+* Fix - Group by goes back to automatic when the date range changes.
+* Fix - Export CSV keeps cleared filters instead of taking filters from another browser tab.
+* Fix - Stock: variations whose stock is kept on the parent no longer show as extra rows.
+* Fix - Paid date with older order storage: the right hour and day when the database is not set to UTC.
 
 = 6.0.0 - 22/12/2026 =
 * New: a rebuilt reports page with tiles, a comparison with the period before or last year, a chart by day, week, month or year, and tables for every report.

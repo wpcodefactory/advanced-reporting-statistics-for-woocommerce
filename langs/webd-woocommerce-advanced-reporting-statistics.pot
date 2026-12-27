@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: Advanced Reporting and Statistics for WooCommerce 6.0.0\n"
+"Project-Id-Version: Advanced Reporting and Statistics for WooCommerce 6.0.1\n"
 "Report-Msgid-Bugs-To: https://wpfactory.com/\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T12:30:31+00:00\n"
+"POT-Creation-Date: 2026-12-27T19:15:22+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: webd-woocommerce-advanced-reporting-statistics\n"
@@ -40,10 +40,10 @@ msgid "https://wpfactory.com"
 msgstr ""
 
 #: includes/class-wpfactory-wc-ars.php:133
-#: includes/core/class-wpfactory-wc-ars-admin.php:382
-#: includes/core/class-wpfactory-wc-ars-admin.php:410
-#: includes/core/class-wpfactory-wc-ars-admin.php:1482
-#: includes/core/class-wpfactory-wc-ars-admin.php:1606
+#: includes/core/class-wpfactory-wc-ars-admin.php:383
+#: includes/core/class-wpfactory-wc-ars-admin.php:411
+#: includes/core/class-wpfactory-wc-ars-admin.php:1484
+#: includes/core/class-wpfactory-wc-ars-admin.php:1612
 msgid "Reports"
 msgstr ""
 
@@ -53,31 +53,31 @@ msgstr ""
 
 #: includes/class-wpfactory-wc-ars.php:174
 #: includes/class-wpfactory-wc-ars.php:175
-#: includes/core/class-wpfactory-wc-ars-admin.php:351
-#: includes/core/class-wpfactory-wc-ars-admin.php:380
+#: includes/core/class-wpfactory-wc-ars-admin.php:352
+#: includes/core/class-wpfactory-wc-ars-admin.php:381
 #: includes/core/class-wpfactory-wc-ars-ai.php:63
 msgid "Reporting & Statistics"
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:56
-#: includes/core/class-wpfactory-wc-ars-admin.php:408
+#: includes/core/class-wpfactory-wc-ars-admin.php:409
 msgid "Overview"
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:57
-#: includes/core/class-wpfactory-wc-ars-admin.php:293
-#: includes/core/class-wpfactory-wc-ars-admin.php:408
-#: includes/core/class-wpfactory-wc-ars-admin.php:1019
+#: includes/core/class-wpfactory-wc-ars-admin.php:294
+#: includes/core/class-wpfactory-wc-ars-admin.php:409
+#: includes/core/class-wpfactory-wc-ars-admin.php:1021
 msgid "Products"
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:58
-#: includes/core/class-wpfactory-wc-ars-admin.php:1482
+#: includes/core/class-wpfactory-wc-ars-admin.php:1484
 msgid "Stock"
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:59
-#: includes/core/class-wpfactory-wc-ars-admin.php:1606
+#: includes/core/class-wpfactory-wc-ars-admin.php:1612
 msgid "Settings"
 msgstr ""
 
@@ -98,32 +98,32 @@ msgid "Not saved. Reload the page and try again."
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:105
-#: includes/core/class-wpfactory-wc-ars-admin.php:742
-#: includes/core/class-wpfactory-wc-ars-admin.php:854
-#: includes/core/class-wpfactory-wc-ars-admin.php:1144
+#: includes/core/class-wpfactory-wc-ars-admin.php:744
+#: includes/core/class-wpfactory-wc-ars-admin.php:856
+#: includes/core/class-wpfactory-wc-ars-admin.php:1146
 msgid "Sales"
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:106
-#: includes/core/class-wpfactory-wc-ars-admin.php:292
-#: includes/core/class-wpfactory-wc-ars-admin.php:744
-#: includes/core/class-wpfactory-wc-ars-admin.php:855
-#: includes/core/class-wpfactory-wc-ars-admin.php:1034
-#: includes/core/class-wpfactory-wc-ars-admin.php:1051
-#: includes/core/class-wpfactory-wc-ars-admin.php:1066
-#: includes/core/class-wpfactory-wc-ars-admin.php:1081
-#: includes/core/class-wpfactory-wc-ars-admin.php:1122
-#: includes/core/class-wpfactory-wc-ars-admin.php:1137
+#: includes/core/class-wpfactory-wc-ars-admin.php:293
+#: includes/core/class-wpfactory-wc-ars-admin.php:746
+#: includes/core/class-wpfactory-wc-ars-admin.php:857
+#: includes/core/class-wpfactory-wc-ars-admin.php:1036
+#: includes/core/class-wpfactory-wc-ars-admin.php:1053
+#: includes/core/class-wpfactory-wc-ars-admin.php:1068
+#: includes/core/class-wpfactory-wc-ars-admin.php:1083
+#: includes/core/class-wpfactory-wc-ars-admin.php:1124
+#: includes/core/class-wpfactory-wc-ars-admin.php:1139
 msgid "Orders"
 msgstr ""
 
 #: includes/core/class-wpfactory-wc-ars-admin.php:107
-#: includes/core/class-wpfactory-wc-ars-admin.php:743
-#: includes/core/class-wpfactory-wc-ars-admin.php:856
-#: includes/core/class-wpfactory-wc-ars-admin.php:989
-#: includes/core/class-wpfactory-wc-ars-admin.php:1018
-#: includes/core/class-wpfactory-wc-ars-admin.php:1141
-#: includes/core/class-wpfactory-wc-ars-admin.php:1365
+#: includes/core/class-wpfactory-wc-ars-admin.php:745
+#: includes/core/class-wpfactory-wc-ars-admin.php:858
+#: includes/core/class-wpfactory-wc-ars-admin.php:991
+#: includes/core/class-wpfactory-wc-ars-admin.php:1020
+#: includes/core/class-wpfactory-wc-ars-admin.php:1143
+#: includes/core/class-wpfactory-wc-ars-admin.php:1367
 msgid "Net sales"
 msgstr ""
 
@@ -192,539 +192,539 @@ msgstr ""
 msgid "Custom range"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:291
+#: includes/core/class-wpfactory-wc-ars-admin.php:292
 msgid "By period"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:294
+#: includes/core/class-wpfactory-wc-ars-admin.php:295
 msgid "Categories"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:295
+#: includes/core/class-wpfactory-wc-ars-admin.php:296
 msgid "Countries"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:296
+#: includes/core/class-wpfactory-wc-ars-admin.php:297
 msgid "Payment methods"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:297
-#: includes/core/class-wpfactory-wc-ars-admin.php:1139
+#: includes/core/class-wpfactory-wc-ars-admin.php:298
+#: includes/core/class-wpfactory-wc-ars-admin.php:1141
 msgid "Coupons"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:298
-#: includes/core/class-wpfactory-wc-ars-admin.php:748
-#: includes/core/class-wpfactory-wc-ars-admin.php:1142
+#: includes/core/class-wpfactory-wc-ars-admin.php:299
+#: includes/core/class-wpfactory-wc-ars-admin.php:750
+#: includes/core/class-wpfactory-wc-ars-admin.php:1144
 msgid "Tax"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:299
-#: includes/core/class-wpfactory-wc-ars-admin.php:747
-#: includes/core/class-wpfactory-wc-ars-admin.php:1140
+#: includes/core/class-wpfactory-wc-ars-admin.php:300
+#: includes/core/class-wpfactory-wc-ars-admin.php:749
+#: includes/core/class-wpfactory-wc-ars-admin.php:1142
 msgid "Refunds"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:300
+#: includes/core/class-wpfactory-wc-ars-admin.php:301
 msgid "Order status"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:347
+#: includes/core/class-wpfactory-wc-ars-admin.php:348
 msgid "Sorry, you are not allowed to see the reports."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:381
+#: includes/core/class-wpfactory-wc-ars-admin.php:382
 msgid "Pro"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:381
+#: includes/core/class-wpfactory-wc-ars-admin.php:382
 msgid "Free"
 msgstr ""
 
 #. translators: 1: order statuses, 2: time zone.
-#: includes/core/class-wpfactory-wc-ars-admin.php:445
+#: includes/core/class-wpfactory-wc-ars-admin.php:446
 #, php-format
 msgid "Orders counted: %1$s. Dates in store time (%2$s)."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:465
+#: includes/core/class-wpfactory-wc-ars-admin.php:467
 msgid "Export CSV"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:481
+#: includes/core/class-wpfactory-wc-ars-admin.php:483
 msgid "Dates"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:492
+#: includes/core/class-wpfactory-wc-ars-admin.php:494
 msgid "From"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:493
+#: includes/core/class-wpfactory-wc-ars-admin.php:495
 msgid "To"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:495
+#: includes/core/class-wpfactory-wc-ars-admin.php:497
 msgid "Compare to"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:497
+#: includes/core/class-wpfactory-wc-ars-admin.php:499
 msgid "The period before"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:498
+#: includes/core/class-wpfactory-wc-ars-admin.php:500
 msgid "Same days last year"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:499
+#: includes/core/class-wpfactory-wc-ars-admin.php:501
 msgid "No comparison"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:506
+#: includes/core/class-wpfactory-wc-ars-admin.php:508
 msgid "Group by"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:508
+#: includes/core/class-wpfactory-wc-ars-admin.php:510
 msgid "Day"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:509
+#: includes/core/class-wpfactory-wc-ars-admin.php:511
 msgid "Week"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:510
+#: includes/core/class-wpfactory-wc-ars-admin.php:512
 msgid "Month"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:511
+#: includes/core/class-wpfactory-wc-ars-admin.php:513
 msgid "Year"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:533
+#: includes/core/class-wpfactory-wc-ars-admin.php:535
 msgid "More filters"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:534
+#: includes/core/class-wpfactory-wc-ars-admin.php:536
 msgid "Product, category, country, payment, customer"
 msgstr ""
 
 #. translators: %s: link to the Pro plugin.
-#: includes/core/class-wpfactory-wc-ars-admin.php:538
+#: includes/core/class-wpfactory-wc-ars-admin.php:540
 #, php-format
 msgid "You will need %s to filter reports."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:539
-#: includes/core/class-wpfactory-wc-ars-admin.php:1640
+#: includes/core/class-wpfactory-wc-ars-admin.php:541
+#: includes/core/class-wpfactory-wc-ars-admin.php:1646
 msgid "Reporting & Statistics Pro"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:543
-#: includes/core/class-wpfactory-wc-ars-admin.php:1628
+#: includes/core/class-wpfactory-wc-ars-admin.php:545
+#: includes/core/class-wpfactory-wc-ars-admin.php:1634
 msgid "Show"
 msgstr ""
 
 #. translators: 1: start date, 2: end date.
-#: includes/core/class-wpfactory-wc-ars-admin.php:564
-#: includes/core/class-wpfactory-wc-ars-admin.php:567
-#: includes/core/class-wpfactory-wc-ars-admin.php:596
+#: includes/core/class-wpfactory-wc-ars-admin.php:566
+#: includes/core/class-wpfactory-wc-ars-admin.php:569
+#: includes/core/class-wpfactory-wc-ars-admin.php:598
 #, php-format
 msgid "%1$s to %2$s"
 msgstr ""
 
 #. translators: %s: date range.
-#: includes/core/class-wpfactory-wc-ars-admin.php:622
+#: includes/core/class-wpfactory-wc-ars-admin.php:624
 #, php-format
 msgid "compared with %s"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:643
+#: includes/core/class-wpfactory-wc-ars-admin.php:645
 msgid "No orders in this period"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:644
+#: includes/core/class-wpfactory-wc-ars-admin.php:646
 msgid "Try \"Last month\" or \"This year so far\", or check which order statuses count in Settings."
 msgstr ""
 
 #. translators: %s: currency code.
-#: includes/core/class-wpfactory-wc-ars-admin.php:652
+#: includes/core/class-wpfactory-wc-ars-admin.php:654
 #, php-format
 msgid "In %s"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:663
+#: includes/core/class-wpfactory-wc-ars-admin.php:665
 msgid "Top products"
 msgstr ""
 
 #. translators: %s: number of items.
-#: includes/core/class-wpfactory-wc-ars-admin.php:670
+#: includes/core/class-wpfactory-wc-ars-admin.php:672
 #, php-format
 msgid "%s sold"
 msgid_plural "%s sold"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:676
+#: includes/core/class-wpfactory-wc-ars-admin.php:678
 msgid "All products"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:687
+#: includes/core/class-wpfactory-wc-ars-admin.php:689
 msgid "Where orders came from"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:726
+#: includes/core/class-wpfactory-wc-ars-admin.php:728
 msgid "No country"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:742
+#: includes/core/class-wpfactory-wc-ars-admin.php:744
 msgid "Net sales plus tax and shipping. Refunds made in the period are taken off."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:743
+#: includes/core/class-wpfactory-wc-ars-admin.php:745
 msgid "Product sales after coupons and refunds, without tax and shipping. The same as WooCommerce Analytics."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:744
+#: includes/core/class-wpfactory-wc-ars-admin.php:746
 msgid "Orders placed in the period with a status that counts."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:745
+#: includes/core/class-wpfactory-wc-ars-admin.php:747
 msgid "Average order"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:745
+#: includes/core/class-wpfactory-wc-ars-admin.php:747
 msgid "Net sales divided by orders."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:746
-#: includes/core/class-wpfactory-wc-ars-admin.php:988
-#: includes/core/class-wpfactory-wc-ars-admin.php:1017
-#: includes/core/class-wpfactory-wc-ars-admin.php:1364
+#: includes/core/class-wpfactory-wc-ars-admin.php:748
+#: includes/core/class-wpfactory-wc-ars-admin.php:990
+#: includes/core/class-wpfactory-wc-ars-admin.php:1019
+#: includes/core/class-wpfactory-wc-ars-admin.php:1366
 msgid "Items sold"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:746
+#: includes/core/class-wpfactory-wc-ars-admin.php:748
 msgid "Quantities sold, less quantities refunded."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:747
+#: includes/core/class-wpfactory-wc-ars-admin.php:749
 msgid "Product part of the refunds made in the period, without tax and shipping."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:748
+#: includes/core/class-wpfactory-wc-ars-admin.php:750
 msgid "Tax on products and shipping, less refunded tax."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:749
-#: includes/core/class-wpfactory-wc-ars-admin.php:1143
+#: includes/core/class-wpfactory-wc-ars-admin.php:751
+#: includes/core/class-wpfactory-wc-ars-admin.php:1145
 msgid "Shipping"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:749
+#: includes/core/class-wpfactory-wc-ars-admin.php:751
 msgid "Shipping charged, without tax, less refunded shipping."
 msgstr ""
 
 #. translators: %s: value in the compared period.
-#: includes/core/class-wpfactory-wc-ars-admin.php:788
+#: includes/core/class-wpfactory-wc-ars-admin.php:790
 #, php-format
 msgid "vs %s"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:837
+#: includes/core/class-wpfactory-wc-ars-admin.php:839
 msgid "Sales by day"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:838
+#: includes/core/class-wpfactory-wc-ars-admin.php:840
 msgid "Sales by week"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:839
+#: includes/core/class-wpfactory-wc-ars-admin.php:841
 msgid "Sales by month"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:840
+#: includes/core/class-wpfactory-wc-ars-admin.php:842
 msgid "Sales by year"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:853
+#: includes/core/class-wpfactory-wc-ars-admin.php:855
 msgid "Chart measure"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:860
+#: includes/core/class-wpfactory-wc-ars-admin.php:862
 msgid "The dotted trend line is a straight-line fit of the full months shown, not a promise."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:926
-#: includes/core/class-wpfactory-wc-ars-admin.php:1372
+#: includes/core/class-wpfactory-wc-ars-admin.php:928
+#: includes/core/class-wpfactory-wc-ars-admin.php:1374
 msgid "Nothing sold in this period."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:955
-#: includes/core/class-wpfactory-wc-ars-admin.php:1098
+#: includes/core/class-wpfactory-wc-ars-admin.php:957
+#: includes/core/class-wpfactory-wc-ars-admin.php:1100
 msgid "Order"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:956
+#: includes/core/class-wpfactory-wc-ars-admin.php:958
 msgid "Date"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:957
-#: includes/core/class-wpfactory-wc-ars-admin.php:1121
-#: includes/core/class-wpfactory-wc-ars-admin.php:1498
+#: includes/core/class-wpfactory-wc-ars-admin.php:959
+#: includes/core/class-wpfactory-wc-ars-admin.php:1123
+#: includes/core/class-wpfactory-wc-ars-admin.php:1500
 msgid "Status"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:958
+#: includes/core/class-wpfactory-wc-ars-admin.php:960
 msgid "Customer"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:959
-#: includes/core/class-wpfactory-wc-ars-admin.php:1033
+#: includes/core/class-wpfactory-wc-ars-admin.php:961
+#: includes/core/class-wpfactory-wc-ars-admin.php:1035
 msgid "Country"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:960
-#: includes/core/class-wpfactory-wc-ars-admin.php:1050
+#: includes/core/class-wpfactory-wc-ars-admin.php:962
+#: includes/core/class-wpfactory-wc-ars-admin.php:1052
 msgid "Payment method"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:961
-#: includes/core/class-wpfactory-wc-ars-admin.php:1009
-#: includes/core/class-wpfactory-wc-ars-admin.php:1115
-#: includes/core/class-wpfactory-wc-ars-admin.php:1155
-#: includes/core/class-wpfactory-wc-ars-admin.php:1194
+#: includes/core/class-wpfactory-wc-ars-admin.php:963
+#: includes/core/class-wpfactory-wc-ars-admin.php:1011
+#: includes/core/class-wpfactory-wc-ars-admin.php:1117
+#: includes/core/class-wpfactory-wc-ars-admin.php:1157
+#: includes/core/class-wpfactory-wc-ars-admin.php:1196
 msgid "Total"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:972
+#: includes/core/class-wpfactory-wc-ars-admin.php:974
 msgid "Guest"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:987
-#: includes/core/class-wpfactory-wc-ars-admin.php:1362
-#: includes/core/class-wpfactory-wc-ars-admin.php:1494
+#: includes/core/class-wpfactory-wc-ars-admin.php:989
+#: includes/core/class-wpfactory-wc-ars-admin.php:1364
+#: includes/core/class-wpfactory-wc-ars-admin.php:1496
 msgid "Product"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:990
-#: includes/core/class-wpfactory-wc-ars-admin.php:1367
+#: includes/core/class-wpfactory-wc-ars-admin.php:992
+#: includes/core/class-wpfactory-wc-ars-admin.php:1369
 msgid "Order lines"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1016
+#: includes/core/class-wpfactory-wc-ars-admin.php:1018
 msgid "Category"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1024
+#: includes/core/class-wpfactory-wc-ars-admin.php:1026
 msgid "No category"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1035
-#: includes/core/class-wpfactory-wc-ars-admin.php:1052
-#: includes/core/class-wpfactory-wc-ars-admin.php:1123
+#: includes/core/class-wpfactory-wc-ars-admin.php:1037
+#: includes/core/class-wpfactory-wc-ars-admin.php:1054
+#: includes/core/class-wpfactory-wc-ars-admin.php:1125
 msgid "Order totals"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1036
+#: includes/core/class-wpfactory-wc-ars-admin.php:1038
 msgid "Without tax and shipping"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1056
+#: includes/core/class-wpfactory-wc-ars-admin.php:1058
 msgid "None"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1065
+#: includes/core/class-wpfactory-wc-ars-admin.php:1067
 msgid "Coupon"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1067
+#: includes/core/class-wpfactory-wc-ars-admin.php:1069
 msgid "Discount"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1080
+#: includes/core/class-wpfactory-wc-ars-admin.php:1082
 msgid "Tax rate"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1082
+#: includes/core/class-wpfactory-wc-ars-admin.php:1084
 msgid "Tax on products"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1083
+#: includes/core/class-wpfactory-wc-ars-admin.php:1085
 msgid "Tax on shipping"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1097
+#: includes/core/class-wpfactory-wc-ars-admin.php:1099
 msgid "Refunded on"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1099
+#: includes/core/class-wpfactory-wc-ars-admin.php:1101
 msgid "Amount"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1136
+#: includes/core/class-wpfactory-wc-ars-admin.php:1138
 msgid "Period"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1138
+#: includes/core/class-wpfactory-wc-ars-admin.php:1140
 msgid "Gross sales"
 msgstr ""
 
 #. translators: %s: product name from the order.
-#: includes/core/class-wpfactory-wc-ars-admin.php:1230
+#: includes/core/class-wpfactory-wc-ars-admin.php:1232
 #, php-format
 msgid "%s (deleted)"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1263
+#: includes/core/class-wpfactory-wc-ars-admin.php:1265
 msgid "Report tables"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1272
+#: includes/core/class-wpfactory-wc-ars-admin.php:1274
 msgid "The totals row is the sum of the rows. Refunds are counted on the day they were made."
 msgstr ""
 
 #. translators: %s: number of rows.
-#: includes/core/class-wpfactory-wc-ars-admin.php:1275
+#: includes/core/class-wpfactory-wc-ars-admin.php:1277
 #, php-format
 msgid "Showing the first 500 of %s rows. Export CSV for all of them."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1291
+#: includes/core/class-wpfactory-wc-ars-admin.php:1293
 msgid "Nothing to show for this period."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1363
-#: includes/core/class-wpfactory-wc-ars-admin.php:1495
+#: includes/core/class-wpfactory-wc-ars-admin.php:1365
+#: includes/core/class-wpfactory-wc-ars-admin.php:1497
 msgid "SKU"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1366
+#: includes/core/class-wpfactory-wc-ars-admin.php:1368
 msgid "Change"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1368
-#: includes/core/class-wpfactory-wc-ars-admin.php:1496
+#: includes/core/class-wpfactory-wc-ars-admin.php:1370
+#: includes/core/class-wpfactory-wc-ars-admin.php:1498
 msgid "In stock"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1370
+#: includes/core/class-wpfactory-wc-ars-admin.php:1372
 msgid "Find a product or SKU"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1404
+#: includes/core/class-wpfactory-wc-ars-admin.php:1406
 msgid "Net sales per product are after coupons and refunds. Deleted products keep the name they had on the order."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1420
+#: includes/core/class-wpfactory-wc-ars-admin.php:1422
 msgid "New"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1436
+#: includes/core/class-wpfactory-wc-ars-admin.php:1438
 msgid "n/a"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1441
-#: includes/core/class-wpfactory-wc-ars-admin.php:1521
+#: includes/core/class-wpfactory-wc-ars-admin.php:1443
+#: includes/core/class-wpfactory-wc-ars-admin.php:1523
 msgid "Out of stock"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1443
+#: includes/core/class-wpfactory-wc-ars-admin.php:1445
 msgid "Not tracked"
 msgstr ""
 
 #. translators: %s: stock quantity.
-#: includes/core/class-wpfactory-wc-ars-admin.php:1452
+#: includes/core/class-wpfactory-wc-ars-admin.php:1454
 #, php-format
 msgid "%s left"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1483
+#: includes/core/class-wpfactory-wc-ars-admin.php:1485
 msgid "Products that are out of stock or running low right now, by the stock WooCommerce has."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1497
+#: includes/core/class-wpfactory-wc-ars-admin.php:1499
 msgid "Low at"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1503
+#: includes/core/class-wpfactory-wc-ars-admin.php:1505
 msgid "Nothing is out of stock or running low"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1503
+#: includes/core/class-wpfactory-wc-ars-admin.php:1505
 msgid "Products show here when they track stock and fall to their low stock amount."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1521
+#: includes/core/class-wpfactory-wc-ars-admin.php:1523
 msgid "Low"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1532
+#: includes/core/class-wpfactory-wc-ars-admin.php:1534
 msgid "Products without stock tracking show only when marked out of stock."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1607
+#: includes/core/class-wpfactory-wc-ars-admin.php:1613
 msgid "Choices save as you make them."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1611
+#: includes/core/class-wpfactory-wc-ars-admin.php:1617
 msgid "Orders that count as sales"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1612
+#: includes/core/class-wpfactory-wc-ars-admin.php:1618
 msgid "Refunds are always taken off. Refunded orders stay ticked so a full refund adds up to zero."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1620
+#: includes/core/class-wpfactory-wc-ars-admin.php:1626
 msgid "Date used for orders"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1620
+#: includes/core/class-wpfactory-wc-ars-admin.php:1626
 msgid "When the order was placed, or when it was paid. Orders not paid yet are left out with \"Paid\"."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1622
+#: includes/core/class-wpfactory-wc-ars-admin.php:1628
 msgid "Placed"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1623
+#: includes/core/class-wpfactory-wc-ars-admin.php:1629
 msgid "Paid"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1627
+#: includes/core/class-wpfactory-wc-ars-admin.php:1633
 msgid "Dashboard widget"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1627
+#: includes/core/class-wpfactory-wc-ars-admin.php:1633
 msgid "Today and this month so far, compared with last month, on the WordPress dashboard."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1635
-#: includes/core/class-wpfactory-wc-ars-admin.php:1642
+#: includes/core/class-wpfactory-wc-ars-admin.php:1641
+#: includes/core/class-wpfactory-wc-ars-admin.php:1648
 msgid "Who can see reports"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1635
+#: includes/core/class-wpfactory-wc-ars-admin.php:1641
 msgid "Administrators and shop managers can."
 msgstr ""
 
 #. translators: %s: link to the Pro plugin.
-#: includes/core/class-wpfactory-wc-ars-admin.php:1639
+#: includes/core/class-wpfactory-wc-ars-admin.php:1645
 #, php-format
 msgid "You will need %s to let another role see reports."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1642
+#: includes/core/class-wpfactory-wc-ars-admin.php:1648
 msgid "Administrators and shop managers"
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1693
+#: includes/core/class-wpfactory-wc-ars-admin.php:1699
 msgid "Tick at least one status."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1725
+#: includes/core/class-wpfactory-wc-ars-admin.php:1731
 msgid "Sorry, you are not allowed to export reports."
 msgstr ""
 
-#: includes/core/class-wpfactory-wc-ars-admin.php:1746
+#: includes/core/class-wpfactory-wc-ars-admin.php:1752
 msgid "Currency"
 msgstr ""
 
