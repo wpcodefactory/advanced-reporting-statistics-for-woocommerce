@@ -175,17 +175,18 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 		 *
 		 * @param array  $args Normalised args.
 		 * @param string $mode previous|year.
+		 * @param string $range Optional preset: day and week presets compare with the same number of days just before.
 		 *
 		 * @return array
 		 */
-		public static function compare_args( $args, $mode ) {
+		public static function compare_args( $args, $mode, $range = '' ) {
 			$tz   = self::tz();
 			$from = new DateTimeImmutable( $args['from'], $tz );
 			$to   = new DateTimeImmutable( $args['to'], $tz );
 			if ( 'year' === $mode ) {
 				$cf = $from->modify( '-1 year' );
 				$ct = $to->modify( '-1 year' );
-			} elseif ( '01' === $from->format( 'd' ) ) {
+			} elseif ( '01' === $from->format( 'd' ) && ! in_array( $range, array( 'today', 'yesterday', 'this_week', 'last_week', 'last_7', 'last_30', 'last_90' ), true ) ) {
 				// Ranges that start on the 1st (month so far, whole months, last 12 months): the same days, whole months back.
 				$months = ( (int) $to->format( 'Y' ) * 12 + (int) $to->format( 'n' ) ) - ( (int) $from->format( 'Y' ) * 12 + (int) $from->format( 'n' ) ) + 1;
 				$cf     = $from->modify( '-' . $months . ' months' );
@@ -347,7 +348,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 				'status'   => 'o.post_status',
 				'currency' => 'm_cur.meta_value',
 				'date'     => 'o.post_date_gmt',
-				'paid'     => "IF(m_paid.meta_value > 0, FROM_UNIXTIME(m_paid.meta_value, '%Y-%m-%d %H:%i:%s'), NULL)",
+				'paid'     => "IF(m_paid.meta_value > 0, DATE_ADD('1970-01-01 00:00:00', INTERVAL CAST(m_paid.meta_value AS UNSIGNED) SECOND), NULL)",
 				'total'    => 'COALESCE(m_total.meta_value,0)+0',
 				'tax'      => '(COALESCE(m_tax.meta_value,0)+COALESCE(m_shiptax.meta_value,0))',
 				'shipping' => 'COALESCE(m_ship.meta_value,0)+0',
@@ -443,7 +444,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 		 * @param array $order_ids  Counted order ids.
 		 * @param array $refund_ids Refund ids in the range.
 		 *
-		 * @return array One row per line item: order_id, item_id, name, product_id, variation_id, qty, subtotal, total, tax.
+		 * @return array One row per line item or fee: order_id, item_id, name, type, product_id, variation_id, qty, subtotal, total, tax.
 		 */
 		public static function items( $order_ids, $refund_ids ) {
 			global $wpdb;
@@ -458,7 +459,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 				$oim = $wpdb->prefix . 'woocommerce_order_itemmeta';
 				// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Integer ids only.
 				$res = $wpdb->get_results(
-					"SELECT oi.order_id, oi.order_item_id AS item_id, oi.order_item_name AS name,
+					"SELECT oi.order_id, oi.order_item_id AS item_id, oi.order_item_name AS name, oi.order_item_type AS type,
 						MAX(CASE WHEN m.meta_key = '_product_id' THEN m.meta_value END) AS product_id,
 						MAX(CASE WHEN m.meta_key = '_variation_id' THEN m.meta_value END) AS variation_id,
 						MAX(CASE WHEN m.meta_key = '_qty' THEN m.meta_value END) AS qty,
@@ -467,7 +468,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 						MAX(CASE WHEN m.meta_key = '_line_tax' THEN m.meta_value END) AS tax
 					FROM {$oi} oi JOIN {$oim} m ON m.order_item_id = oi.order_item_id
 						AND m.meta_key IN ('_product_id','_variation_id','_qty','_line_subtotal','_line_total','_line_tax')
-					WHERE oi.order_item_type = 'line_item' AND oi.order_id IN ({$in})
+					WHERE oi.order_item_type IN ('line_item','fee') AND oi.order_id IN ({$in})
 					GROUP BY oi.order_item_id",
 					ARRAY_A
 				);
@@ -716,6 +717,13 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Data' ) ) :
 					continue;
 				}
 				$day      = $is_refund ? $refund_day[ $it['order_id'] ] : $order_day[ $it['order_id'] ];
+				if ( isset( $it['type'] ) && 'fee' === $it['type'] ) {
+					// Order fees count in sales like WooCommerce Analytics; a refund already takes its fee part off.
+					if ( ! $is_refund ) {
+						$add( $c, $day, 'gross', (float) $it['total'] );
+					}
+					continue;
+				}
 				$qty      = (float) $it['qty'];
 				$subtotal = (float) $it['subtotal'];
 				$total    = (float) $it['total'];

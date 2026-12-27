@@ -228,7 +228,8 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 			}
 			$compare = $pick( 'compare', 'previous' );
 			$compare = in_array( $compare, array( 'previous', 'year', 'none' ), true ) ? $compare : 'previous';
-			$group   = $pick( 'group', '' );
+			// The script unticks the group when the range changes: the form then sends no group and the size is chosen again.
+			$group   = isset( $src['range'] ) && ! isset( $src['group'] ) ? '' : $pick( 'group', '' );
 			$group   = in_array( $group, array( 'day', 'week', 'month', 'year' ), true ) ? $group : '';
 			if ( $group && self::too_many_points( $from, $to, $group ) ) {
 				$group = '';
@@ -461,7 +462,8 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 					'_wpnonce' => wp_create_nonce( 'wpfactory_wc_ars_export' ),
 				)
 			);
-			$url   = add_query_arg( array_map( 'rawurlencode', array_filter( array_map( 'strval', $query ), 'strlen' ) ), admin_url( 'admin-post.php' ) );
+			// Empty filters stay in the link, so the export does not fill them from a view saved in another tab.
+			$url   = add_query_arg( array_map( 'rawurlencode', array_map( 'strval', $query ) ), admin_url( 'admin-post.php' ) );
 			echo '<a class="btn btn-secondary" data-export href="' . esc_url( $url ) . '">' . esc_html__( 'Export CSV', 'webd-woocommerce-advanced-reporting-statistics' ) . '</a>';
 		}
 
@@ -611,7 +613,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 			$args    = $report['args'];
 			$compare = null;
 			if ( 'none' !== $view['compare'] ) {
-				$cargs   = WPFactory_WC_ARS_Data::compare_args( $args, $view['compare'] );
+				$cargs   = WPFactory_WC_ARS_Data::compare_args( $args, $view['compare'], $view['range'] );
 				$compare = WPFactory_WC_ARS_Data::report( $cargs );
 			}
 			$label  = self::range_label( $args['from'], $args['to'] );
@@ -1564,6 +1566,10 @@ if ( ! class_exists( 'WPFactory_WC_ARS_Admin' ) ) :
 			foreach ( array_unique( array_merge( $ids, $vars ) ) as $id ) {
 				$p = wc_get_product( $id );
 				if ( ! $p || $p->is_type( 'variable' ) && ! $p->managing_stock() ) {
+					continue;
+				}
+				if ( $p->is_type( 'variation' ) && 'parent' === $p->get_manage_stock() ) {
+					// Stock kept on the parent: the parent row covers its variations.
 					continue;
 				}
 				if ( $p->managing_stock() ) {

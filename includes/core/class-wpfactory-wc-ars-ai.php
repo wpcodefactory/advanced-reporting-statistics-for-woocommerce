@@ -315,7 +315,7 @@ if ( ! class_exists( 'WPFactory_WC_ARS_AI' ) ) :
 				wp_send_json_success( array( 'html' => self::card( $cached ) ) );
 			}
 			$report  = WPFactory_WC_ARS_Data::report( WPFactory_WC_ARS_Admin::report_args( $view ) );
-			$compare = 'none' !== $view['compare'] ? WPFactory_WC_ARS_Data::report( WPFactory_WC_ARS_Data::compare_args( $report['args'], $view['compare'] ) ) : null;
+			$compare = 'none' !== $view['compare'] ? WPFactory_WC_ARS_Data::report( WPFactory_WC_ARS_Data::compare_args( $report['args'], $view['compare'], $view['range'] ) ) : null;
 			$tool    = array(
 				'name'         => 'report_summary',
 				'description'  => 'The summary of the sales report.',
